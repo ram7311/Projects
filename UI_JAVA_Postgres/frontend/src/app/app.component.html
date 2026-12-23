@@ -1,0 +1,26 @@
+<div><h2 class="text-center text-3xl font-bold text-teal-500">User System</h2></div>
+
+<div class="font-medium text-center text-gray-500 border-b border-gray-300">
+<ul class="flex">
+
+  <li class="me-5">
+    <button class="p-4 text-purple-500 border-b-2 border-purple-500" id="nav-reg" (click)="navClick('registration')">
+    Registration
+  </button>
+  </li>
+
+  <li class="me-5">
+    <button class="p-4 text-green-500 border-b-2 border-green-500" (click)="navClick('login')">
+    Login
+  </button>
+  </li>
+
+  <li class="me-5">
+    <button class="p-4 text-pink-500 border-b-2 border-pink-500" (click)="navClick('users')">
+    Users
+  </button>
+  
+  </li>
+</ul>
+</div>
+<router-outlet></router-outlet>

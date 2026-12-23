@@ -1,0 +1,49 @@
+<div class="flex justify-center items-center bg-gray-100">
+    <div class="max-w-lg w-full h-auto p-6 bg-white border border-gray-200 rounded-lg">
+        <form>
+            <div class="mb-5">
+                <label for="name" class="mb-2 font-medium text-gray-500 required">Name</label>
+                <input type="text" [(ngModel)]="name" id="name" name="name" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:ring-blue-500 ">
+            </div>
+            <div class="mb-5">
+                <label for="gender" class="mb-2 font-medium text-gray-500 required">Gender</label>
+                <input type="text" [(ngModel)]="gender" id="gender" name="gender" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="phone" class="mb-2 font-medium text-gray-500 required">phone</label>
+                <input type="text"  [(ngModel)]="phone" id="phone" name="phone" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="email" class="mb-2 font-medium text-gray-500 required">email</label>
+                <input type="text"  [(ngModel)]="email" id="email" name="email" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="street" class="mb-2 font-medium text-gray-500 required">street</label>
+                <input type="text"  [(ngModel)]="street" id="street" name="street" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="city" class="mb-2 font-medium text-gray-500 required">city</label>
+                <input type="text"  [(ngModel)]="city" id="city" name="city" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="state" class="mb-2 font-medium text-gray-500 required">state</label>
+                <input type="text"  [(ngModel)]="state" id="state" name="state" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="country" class="mb-2 font-medium text-gray-500 required">country</label>
+                <input type="text"  [(ngModel)]="country" id="country" name="country" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="pincode" class="mb-2 font-medium text-gray-500 required">pincode</label>
+                <input type="text"  [(ngModel)]="pincode" id="pincode" name="pincode" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div class="mb-5">
+                <label for="DOB" class="mb-2 font-medium text-gray-500 required">DOB</label>
+                <input type="text"  [(ngModel)]="DOB" id="DOB" name="DOB" class="w-full border border-gray-300 text-gray-900 rounded-lg focus:border-blue-500">
+            </div>
+            <div>
+                 <button class="w-full border border-blue-500 rounded-lg p-2 bg-blue-700 text-white "(click)="onRegisterClick()">Register</button>
+            </div>
+        </form>
+    </div>
+</div>

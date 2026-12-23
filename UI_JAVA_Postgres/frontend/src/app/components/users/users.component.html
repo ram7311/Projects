@@ -1,0 +1,39 @@
+<div class="flex justify-center items-center ">
+    <div class="mt-10 p-4 bg-white h-auto border border-gray-200 rounded-lg">
+
+        <table >
+
+            <thead>
+                <tr>
+                    <th class="border-b px-4 py-2">Name</th>
+                    <th class="border-b px-4 py-2">Gender</th>
+                    <th class="border-b px-4 py-2">Phone</th>
+                    <th class="border-b px-4 py-2">Email</th>
+                    <th class="border-b px-4 py-2">Street</th>
+                    <th class="border-b px-4 py-2">City</th>
+                    <th class="border-b px-4 py-2">State</th>
+                    <th class="border-b px-4 py-2">Country</th>
+                    <th class="border-b px-4 py-2">Pincode</th>
+                    <th class="border-b px-4 py-2">Date of Birth</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let user of users">
+                    <td class="border-b px-4 py-2">{{ user.name }}</td>
+                    <td class="border-b px-4 py-2">{{ user.gender }}</td>
+                    <td class="border-b px-4 py-2">{{ user.phone }}</td>
+                    <td class="border-b px-4 py-2">{{ user.email }}</td>
+                    <td class="border-b px-4 py-2">{{ user.street }}</td>
+                    <td class="border-b px-4 py-2">{{ user.city }}</td>
+                    <td class="border-b px-4 py-2">{{ user.state }}</td>
+                    <td class="border-b px-4 py-2">{{ user.country }}</td>
+                    <td class="border-b px-4 py-2">{{ user.pincode }}</td>
+                    <td class="border-b px-4 py-2">{{ user.DOB }}</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+
+    </div>
+</div>

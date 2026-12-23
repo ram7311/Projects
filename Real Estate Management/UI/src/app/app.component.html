@@ -1,0 +1,33 @@
+<!-- app/app.component.html -->
+
+<h1>Real Estate Management</h1>
+<app-add-property (propertyAdded)="onPropertyAdded($event)">
+    </app-add-property>
+
+<!-- Filter Options -->
+<div>
+  <label for="sortBy">Sort By:</label>
+  <select
+    id="sortBy"
+    [(ngModel)]="filterOptions.sortBy"
+    (change)="applyFilter()"
+  >
+    <option value="">None</option>
+    <option value="price">Price</option>
+    <option value="area">Area</option>
+  </select>
+  <label for="sortOrder">Sort Order:</label>
+  <select
+    id="sortOrder"
+    [(ngModel)]="filterOptions.sortOrder"
+    (change)="applyFilter()"
+  >
+    <option value="asc">Ascending</option>
+    <option value="desc">Descending</option>
+  </select>
+</div>
+
+<app-property-list
+  [properties]="filteredProperties"
+  (deleteProperty)="onDeleteProperty($event)"
+></app-property-list>

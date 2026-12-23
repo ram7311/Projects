@@ -1,0 +1,19 @@
+<div class="flex justify-center items-center mt-10">
+<div class="max-w-lg w-full h-auto p-6 bg-white border border-gray-200 rounded-lg">
+
+    <form>
+        <div class="mb-2">
+          <label for="name" class="mb-2 text-gray-500 font-medium required">name</label>
+          <input type="text" [(ngModel)]="name" name="name" class="w-full rounded-lg border-gray-300 focus: border-blue-500 ">
+        </div>
+        <div class="mb-2">
+            <label for="pincode" class="mb-2 text-gray-500 font-medium required">pincode</label>
+            <input type="text" [(ngModel)]="pincode" name="pincode" class="w-full rounded-lg border-gray-300 focus: border-blue-500 ">
+          </div>
+
+        <div>
+            <button class="w-full border border-blue-500 bg-blue-700 text-white rounded-lg p-2" (click)="onLoginClick()">Login</button>
+        </div>
+    </form>
+</div>
+</div>
